@@ -26,11 +26,12 @@ cp -R vendor/aoliverio/builder/webroot/bower_components webroot/bower_components
 
 Edit initialize function in src/Controller/AppController:
 ```php
-public function initialize() {
-    parent::initialize();
-
-    // Use default Builder layout
-    $this->viewBuilder()->layout('Builder/default');
+class AppController extends Controller {
+    public function initialize() {
+        parent::initialize();
+        // Use default Builder layout
+        $this->viewBuilder()->layout('Builder/default');
+    }
 }
 ```
 If you want to download a blank CakePHP 3.x application, configured to use the Builder, see [Builder StarterKit](https://github.com/aoliverio/builder-starterkit)
