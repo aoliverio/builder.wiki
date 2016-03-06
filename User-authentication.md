@@ -44,7 +44,7 @@ class AppController extends Controller {
     }
 }
 ```
-## Define login action 
+## Define authentication method 
 Create a login action in UsersController and change template in 'Builder/signin', as follows:
 ```php
 class UsersController extends AppController {
