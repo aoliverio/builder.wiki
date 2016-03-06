@@ -21,7 +21,7 @@ class UsersController extends AppController {
     ...
 }
 ```
-## Define template
+## Define login template
 Create simple template login.ctp and save it in scr/Template/Users.
 ```php
 <?= $this->Flash->render('auth') ?>
