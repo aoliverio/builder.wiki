@@ -1,7 +1,7 @@
 # User authentication
 
 ## Set Auth component
-Load and setting the cake Auth component 
+Load and setting the cake Auth component in your appController:
 ```php
 class AppController extends Controller {
     public function initialize() {
@@ -36,7 +36,9 @@ class AppController extends Controller {
         // Allow only display action without sign in.
         $this->Auth->allow(['display']);
     }
+
     public function isAuthorized($user) {
+        
         // Allow all action for authenticate user
         return true;
     }
