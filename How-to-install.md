@@ -1,6 +1,6 @@
 # How to install
 
-In this page I describe how to install Builder plugin for CakePHP 3.x application. The last released of Builder use CakePHP 3.2 and it's dependency libs.
+In this page I describe how to install Builder plugin in your CakePHP 3.x application. The last released of Builder use CakePHP 3.2 and it's dependency libs.
 
 Download Builder plugin with composer:
 ```
@@ -33,3 +33,4 @@ public function initialize() {
     $this->viewBuilder()->layout('Builder/default');
 }
 ```
+If you want to download a blank CakePHP 3.x application, configured to use the Builder, see [Builder StarterKit](https://github.com/aoliverio/builder-starterkit)
