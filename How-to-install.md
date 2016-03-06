@@ -19,7 +19,7 @@ cp -R vendor/aoliverio/builder/webroot/css/builder webroot/css/builder
 cp -R vendor/aoliverio/builder/webroot/js/builder webroot/js/builder
 ```
 
-Copy files from Builder bower_components dependencies in your CakePHP app:
+Copy files from Builder bower_components in your CakePHP app:
 ```
 cp -R vendor/aoliverio/builder/webroot/bower_components webroot/bower_components
 ```
