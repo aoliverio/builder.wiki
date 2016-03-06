@@ -12,7 +12,7 @@ Load Builder plugin:
 bin/cake plugin load Builder
 ```
 
-Copy paste Builder layout, style and script on your CakePHP app:
+Copy paste Builder layouts, styles and scripts on your CakePHP app:
 ```
 cp -R vendor/aoliverio/builder/src/Template/Layout/examples src/Template/Layout/Builder
 cp -R vendor/aoliverio/builder/webroot/css/builder webroot/css/builder
