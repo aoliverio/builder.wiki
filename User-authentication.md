@@ -2,7 +2,7 @@
 
 
 ## Define login action 
-Create a login action in UsersController and change template in 'Builder/signin' as follows:
+Create a login action in UsersController and change template in 'Builder/signin', as follows:
 ```php
 class UsersController extends AppController {
     ...
@@ -22,7 +22,7 @@ class UsersController extends AppController {
 }
 ```
 ## Define template
-Create login.ctp in scr/Template/Users
+Create simple template login.ctp and save it in scr/Template/Users.
 ```php
 <?= $this->Flash->render('auth') ?>
 <?= $this->Form->create() ?>
