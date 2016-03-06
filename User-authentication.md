@@ -2,7 +2,7 @@
 
 
 ## Define login action 
-Create a login action in UsersController
+Create a login action in UsersController and change template in 'Builder/signin' as follows:
 ```php
 class UsersController extends AppController {
     ...
