@@ -34,4 +34,16 @@ class AppController extends Controller {
     }
 }
 ```
+
+Edit initialize function in src/View/AppView:
+```php
+class AppView extends View {
+    public function initialize() {
+        parent::initialize();
+        // Set form templates from \Builder\Lib\Helper
+        $this->Form->templates(\Builder\Lib\Helper::getTemplates());
+    }
+}
+```
+## 
 If you want to download a blank CakePHP 3.x application, configured to use the Builder, see [Builder StarterKit](https://github.com/aoliverio/builder-starterkit)
