@@ -65,6 +65,17 @@ class UsersController extends AppController {
     ...
 }
 ```
+To sign out the authenticated user, implement logout function in the same controller:
+```php
+class UsersController extends AppController {
+    ...
+    public function logout() {
+        $this->Flash->success(__('You are now logged out.'));
+        return $this->redirect($this->Auth->logout());
+    }
+    ...
+}
+```
 ## Define login template
 Create simple template login.ctp and save it in scr/Template/Users.
 ```php
