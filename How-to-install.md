@@ -19,6 +19,11 @@ cp -R vendor/aoliverio/builder/webroot/css/builder webroot/css/builder
 cp -R vendor/aoliverio/builder/webroot/js/builder webroot/js/builder
 ```
 
+Copy & paste Builder bower_components dependencies on your CakePHP app:
+```
+cp -R vendor/aoliverio/builder/webroot/bower_components webroot/bower_components
+```
+
 Edit initialize function in src/Controller/AppController:
 ```php
 public function initialize() {
