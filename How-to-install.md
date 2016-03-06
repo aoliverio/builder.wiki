@@ -1,0 +1,30 @@
+# How to install
+
+In this page I describe how to install Builder plugin for CakePHP 3.x application. The last released of Builder use CakePHP 3.2 and it's dependency libs.
+
+Download Builder plugin with composer:
+```
+composer require aoliverio/builder
+```
+
+Load Builder plugin in your application:
+```
+bin/cake plugin load Builder
+```
+
+Copy & paste Builder layouts, styles and scripts on your CakePHP app:
+```
+cp -R vendor/aoliverio/builder/src/Template/Layout/examples src/Template/Layout/Builder
+cp -R vendor/aoliverio/builder/webroot/css/builder webroot/css/builder
+cp -R vendor/aoliverio/builder/webroot/js/builder webroot/js/builder
+```
+
+Edit initialize function in src/Controller/AppController:
+```php
+public function initialize() {
+    parent::initialize();
+
+    // Use default Builder layout
+    $this->viewBuilder()->layout('Builder/default');
+}
+```
