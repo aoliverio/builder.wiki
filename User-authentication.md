@@ -1,6 +1,47 @@
 # User authentication
 
+## Set Auth component
+Load and setting the cake Auth component 
+```php
+class AppController extends Controller {
+    public function initialize() {
+        parent::initialize();
+        
+        // Use cake Auth component
+        $this->loadComponent('Auth', [
+            'authorize' => 'Controller',
+            'authenticate' => [
+                'Form' => [
+                    'fields' => [
+                        'username' => 'email',
+                        'password' => 'password'
+                    ]
+                ]
+            ],
+            'loginAction' => [
+                'controller' => 'Users',
+                'action' => 'login'
+            ],
+            'loginRedirect' => [
+                'controller' => 'Users',
+                'action' => 'index'
+            ],
+            'logoutRedirect' => [
+                'controller' => 'Pages',
+                'action' => 'display',
+                'home'
+            ]
+        ]);
 
+        // Allow only display action without sign in.
+        $this->Auth->allow(['display']);
+    }
+    public function isAuthorized($user) {
+        // Allow all action for authenticate user
+        return true;
+    }
+}
+```
 ## Define login action 
 Create a login action in UsersController and change template in 'Builder/signin', as follows:
 ```php
