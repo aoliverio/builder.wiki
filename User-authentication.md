@@ -58,6 +58,7 @@ class UsersController extends AppController {
             }
             $this->Flash->error(__('Your username or password is incorrect.'));
         }
+
         // Set signin layout from Builder
         $this->viewBuilder()->layout('Builder/signin');
     }
