@@ -5,6 +5,7 @@
 Create a login action in UsersController
 ```php
 class UsersController extends AppController {
+    ...
     public function login() {
         if ($this->request->is('post')) {
             $user = $this->Auth->identify();
@@ -14,7 +15,6 @@ class UsersController extends AppController {
             }
             $this->Flash->error(__('Your username or password is incorrect.'));
         }
-
         // Set signin layout from Builder
         $this->viewBuilder()->layout('Builder/signin');
     }
