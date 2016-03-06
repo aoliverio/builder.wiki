@@ -1,4 +1,4 @@
-# Builder Layouts
+# Builder layouts
 
 All files layouts defined in Builder/src/Template/Layout/examples
 
