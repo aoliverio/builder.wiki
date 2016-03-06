@@ -19,7 +19,7 @@ cp -R vendor/aoliverio/builder/webroot/css/builder webroot/css/builder
 cp -R vendor/aoliverio/builder/webroot/js/builder webroot/js/builder
 ```
 
-Edit your src/Controller/AppController:
+Edit initialize function in your src/Controller/AppController:
 ```php
     public function initialize() {
         parent::initialize();
