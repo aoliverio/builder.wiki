@@ -40,7 +40,7 @@ class AppController extends Controller {
 
     public function isAuthorized($user) {
         
-        // Allow all action for authenticate user
+        // Allow all action for authenticated user
         return true;
     }
 }
