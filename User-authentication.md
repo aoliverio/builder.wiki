@@ -49,7 +49,9 @@ class AppController extends Controller {
 Create a login action in UsersController and change template in 'Builder/signin', as follows:
 ```php
 class UsersController extends AppController {
-    ...
+
+    // Code from bake.
+
     public function login() {
         if ($this->request->is('post')) {
             $user = $this->Auth->identify();
@@ -63,18 +65,18 @@ class UsersController extends AppController {
         // Set signin layout from Builder
         $this->viewBuilder()->layout('Builder/signin');
     }
-    ...
 }
 ```
 To sign out the authenticated user, implement logout function in the same controller:
 ```php
 class UsersController extends AppController {
-    ...
+
+    // Code from bake.
+
     public function logout() {
         $this->Flash->success(__('You are now logged out.'));
         return $this->redirect($this->Auth->logout());
     }
-    ...
 }
 ```
 ## Adding password hashing
