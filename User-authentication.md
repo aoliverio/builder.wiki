@@ -77,6 +77,24 @@ class UsersController extends AppController {
     ...
 }
 ```
+## Adding password hashing
+CakePHP will call convention based setter methods any time a property is set in one of your entities. 
+Let’s add a setter for the password. In src/Model/Entity/User.php add the following:
+```
+namespace App\Model\Entity;
+
+use Cake\Auth\DefaultPasswordHasher;
+use Cake\ORM\Entity;
+
+class User extends Entity{
+
+    // Code from bake.
+
+    protected function _setPassword($value){
+        $hasher = new DefaultPasswordHasher();
+        return $hasher->hash($value);
+    }
+}
 ## Define login template
 Create simple template login.ctp and save it in scr/Template/Users.
 ```php
