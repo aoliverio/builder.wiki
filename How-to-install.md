@@ -14,7 +14,7 @@ bin/cake plugin load Builder
 
 Copy files from Builder layouts, styles and scripts in your CakePHP app:
 ```
-cp -R vendor/aoliverio/builder/src/Template/Layout/builder src/Template/Layout/Builder
+cp -R vendor/aoliverio/builder/src/Template/Layout/builder src/Template/Layout/builder
 cp -R vendor/aoliverio/builder/webroot/css/builder webroot/css/builder
 cp -R vendor/aoliverio/builder/webroot/js/builder webroot/js/builder
 ```
@@ -60,5 +60,5 @@ bin/cake bake all users -t Builder
 
 View official guide to use the bake shell commands [Code Generation with Bake](http://book.cakephp.org/3.0/en/bake/usage.html).
 
-## Sample application
+## Preconfigured sample application
 If you want to download a blank CakePHP 3.x application, configured to use the Builder, see the under construction [Builder StarterKit](https://github.com/aoliverio/builder-starterkit)
