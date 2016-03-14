@@ -6,7 +6,7 @@ Consult the following pages to learn the basic principles of the plugin Builder:
 * [Tutorial to define user authentication in Builder](https://github.com/aoliverio/builder/wiki/Tutorial:-user-authentication).
 
 ## Generated GUI in Bootstrap 3 style
-Builder uses Bake shell command to generate the crud GUI in Bootstrap 3 style. The add, edit, delete and added action filter, are opened in a modal view. For the index template is uses the DataTables jquery plugin, with main integrated components to search, number items per page and paginate data.
+Builder uses Bake shell command to generate the crud GUI in Bootstrap 3 style. The add, edit, delete and added 'filter' action, are opened in a modal view. For the index template is uses the DataTables jquery plugin, with main integrated components to search, number items per page and paginate data.
 
 ![base-gui-example](https://raw.githubusercontent.com/aoliverio/builder/master/Docs/images/base-gui-example.png)
 
