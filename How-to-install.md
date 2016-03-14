@@ -14,14 +14,14 @@ bin/cake plugin load Builder
 
 Copy files from Builder layouts, styles and scripts in your CakePHP app:
 ```
-cp -R vendor/aoliverio/builder/src/Template/Layout/builder src/Template/Layout/builder
-cp -R vendor/aoliverio/builder/webroot/css/builder webroot/css/builder
-cp -R vendor/aoliverio/builder/webroot/js/builder webroot/js/builder
+cp -R vendor/aoliverio/builder/src/Template/Layout/builder src/Template/Layout/
+cp -R vendor/aoliverio/builder/webroot/css/builder webroot/css/
+cp -R vendor/aoliverio/builder/webroot/js/builder webroot/js/
 ```
 
 Copy files from Builder bower_components in your CakePHP app:
 ```
-cp -R vendor/aoliverio/builder/webroot/bower_components webroot/bower_components
+cp -R vendor/aoliverio/builder/webroot/bower_components webroot/
 ```
 
 Edit initialize function in src/Controller/AppController, it requires no change to the standard behavior.
