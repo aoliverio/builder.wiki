@@ -11,7 +11,7 @@ bin/cake bake all users -t Builder
 View official guide to use the bake shell commands [Code Generation with Bake](http://book.cakephp.org/3.0/en/bake/usage.html).
 
 ## DataTables plugin
-For all the plugin settings, see the guide on the official website [http://datatables.net/](http://datatables.net/). The following are some major examples:
+For all the plugin settings, see the guide on the official website [DataTables](http://datatables.net/). The following are some major examples:
 
 ### Internationalisation 
 To set globally i18n datatables objects, open the file webroot/js/builder/base.js open edit `datatables` selector as follows:
