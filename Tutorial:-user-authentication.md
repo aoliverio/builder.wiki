@@ -101,7 +101,7 @@ class User extends Entity{
 }
 ```
 ## Define login template
-You can define a template for the login action 'login.ctp' and save it in scr/Template/Users.
+You can define a customized template for the login action 'login.ctp' and save it in scr/Template/Users.
 The Builder signin layout uses this integrated code in `<div class="form-signin"></div>`.
 ```php
 <?= $this->Flash->render('auth') ?>
