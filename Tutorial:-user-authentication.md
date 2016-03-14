@@ -62,8 +62,10 @@ class UsersController extends AppController {
             $this->Flash->error(__('Your username or password is incorrect.'));
         }
 
-        // Set signin layout from Builder
-        $this->viewBuilder()->layout('Builder/signin');
+        // Set signin layout from Layout/builder
+        $this->viewBuilder()->layout('builder/signin');
+        // Use the layout without Template 
+        $this->render(false);
     }
 }
 ```
@@ -99,7 +101,8 @@ class User extends Entity{
 }
 ```
 ## Define login template
-Create simple template login.ctp and save it in scr/Template/Users.
+You can define a template for the login action 'login.ctp' and save it in scr/Template/Users.
+The Builder signin layout uses this integrated code in `<div class="form-signin"></div>`.
 ```php
 <?= $this->Flash->render('auth') ?>
 <?= $this->Form->create() ?>
