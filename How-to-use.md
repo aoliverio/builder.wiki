@@ -3,7 +3,7 @@
 In this page I discribes how to use Builder plugin to generate a beautiful mask in Bootstrap 3 style, using shell Bake command.
 
 ## Bake with Builder theme
-Use the BAKE shell commands to generate code with the theme Builder, for example if you need to generate the code for Users tables, launches this shell command:
+Use the BAKE shell commands to generate code with the theme Builder, for example if you need to generate the code for Users table, launches this shell command:
 ```
 bin/cake bake all users -t Builder
 ```
