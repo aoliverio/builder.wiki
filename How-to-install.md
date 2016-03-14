@@ -31,7 +31,7 @@ class AppController extends Controller {
         parent::initialize();
  
         // to customize insert your code here
-        // see how to use page on Wiki section
+        // see 'how to use' page on Wiki section
     }
 }
 ```
