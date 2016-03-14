@@ -46,7 +46,7 @@ class AppView extends View {
     public function initialize() {
 
         // to customize insert your code here
-        // see how to use page on Wiki section
+        // see 'how to use' page on Wiki section
 
         parent::initialize();
     }
