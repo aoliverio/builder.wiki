@@ -61,4 +61,4 @@ bin/cake bake all users -t Builder
 View official guide to use the bake shell commands [Code Generation with Bake](http://book.cakephp.org/3.0/en/bake/usage.html).
 
 ## Preconfigured sample application
-If you want to download a blank CakePHP 3.x application, configured to use the Builder, see the under construction [Builder StarterKit](https://github.com/aoliverio/builder-starterkit)
+If you want to download a blank CakePHP 3.x application, configured to use the Builder, see the [Builder StarterKit](https://github.com/aoliverio/builder-starterkit) (**This package has not yet been released**)
