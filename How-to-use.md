@@ -28,3 +28,12 @@ $(document).ready(function () {
     });
 });
 ```
+
+## Layout
+
+If you want to change `<h1>title</h1>` defined in Builder layout, you can assign `<h1>custom title</h1>` in your view template directly, as follow:
+
+```php
+// Assign custom title in view template
+$this->assign('title', 'Custom Title');
+```
