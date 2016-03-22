@@ -1,7 +1,7 @@
 # User authentication
 It's possible to implement the authentication system for your application using the CakePHP 3.x Auth component and the layout Builder/signin defined in Bootstrap 3 style.
 
-## Create Users table
+## Create users table
 Define users table in your database, as follows:
 
 ```
@@ -17,7 +17,7 @@ CREATE TABLE `users` (
 )
 ```
 
-## Bake Users with Builder
+## Bake users with Builder
 Bake table using Builder theme, as follows:
 
 ```
