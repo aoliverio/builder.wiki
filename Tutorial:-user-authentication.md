@@ -110,8 +110,8 @@ Let’s add a setter for the password. In src/Model/Entity/User.php add the foll
 ```php
 namespace App\Model\Entity;
 
-use Cake\Auth\DefaultPasswordHasher;
 use Cake\ORM\Entity;
+use Cake\Auth\DefaultPasswordHasher;
 
 class User extends Entity{
 
