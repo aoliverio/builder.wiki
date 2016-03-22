@@ -1,4 +1,4 @@
-# Main Features
+# Main features
 
 This is only main features, for more information see the [Builder web site](http://aoliverio.github.io/builder/).
 
