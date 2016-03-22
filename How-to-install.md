@@ -53,11 +53,6 @@ class AppView extends View {
 }
 ```
 
-Use the BAKE shell commands to generate code with the theme Builder, for example if you need to generate the code for Users:
-```
-bin/cake bake all users -t Builder
-```
-
 View official guide to use the bake shell commands [Code Generation with Bake](http://book.cakephp.org/3.0/en/bake/usage.html).
 
 ## Preconfigured sample application
