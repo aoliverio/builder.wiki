@@ -1,6 +1,29 @@
 # User authentication
 It's possible to implement the authentication system for your application using the CakePHP 3.x Auth component and the layout Builder/signin defined in Bootstrap 3 style.
 
+## Create Users table
+Define users table in your database, as follows:
+
+```
+CREATE TABLE `users` (
+  `id` int(11) AUTO_INCREMENT PRIMARY KEY,
+  `name` varchar(255) NOT NULL,
+  `email` varchar(255) NOT NULL,
+  `password` varchar(255) NOT NULL,
+  `role` varchar(255) NOT NULL DEFAULT 'admin',
+  `is_enable` tinyint(1) DEFAULT '0',
+  `created` timestamp NULL DEFAULT NULL,
+  `modified` datetime DEFAULT NULL
+)
+```
+
+## Bake Users with Builder
+Bake table using Builder theme, as follows:
+
+```
+bin/cake bake all users -t Builder
+```
+
 ## Setup Auth component
 Load and setting the cake Auth component in your appController:
 ```php
