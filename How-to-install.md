@@ -53,5 +53,7 @@ class AppView extends View {
 }
 ```
 
-## Preconfigured sample application
-If you want to download a blank CakePHP 3.x application, configured to use the Builder, see the [Builder StarterKit](https://github.com/aoliverio/builder-starterkit) (**This package has not yet been released**).
+## Sample application
+If you want to download an empty CakePHP 3.x application, configured to use the Builder, see the [Builder StarterKit](https://github.com/aoliverio/builder-starterkit) (**This package has not yet been released**).
+
+If you want to download a demo CakePHP 3.x application, configured to use the Builder, with main Builder Extensions see [Builder DemoApp](https://github.com/aoliverio/builder-demoapp) (**This package has not yet been released**).
