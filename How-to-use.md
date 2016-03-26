@@ -43,3 +43,32 @@ $this->assign('title', 'Custom Title');
 // Other view directive...
 ?>
 ```
+## Flash message
+
+By default the Flash->render using the template defined in the Builder/Template/Element/Flash for the key 'flash ' which is set by default by the Flash component, unless specifically stated.
+
+For a custom behavior compared to the standard you need to define a key, as shown below:
+
+```php
+// In your Controller
+$this->Flash->success('The user has been saved', [
+    'key' => 'positive',
+    'params' => [
+        'name' => $user->name,
+        'email' => $user->email
+    ]
+]);
+
+// In your View
+<?= $this->Flash->render('positive') ?>
+
+<!-- In src/Template/Element/Flash/success.ctp -->
+<div id="flash-<?= h($key) ?>" class="message-info success">
+    <?= h($message) ?>: <?= h($params['name']) ?>, <?= h($params['email']) ?>.
+</div>
+```
+
+See CakePHP guide section /Controllers/Components/FlashComponent for further details.
+
+
+
