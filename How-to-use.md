@@ -43,7 +43,7 @@ $this->assign('title', 'Custom Title');
 // Other view directive...
 ?>
 ```
-## Flash message
+### Flash message
 
 By default the Flash->render using the template defined in the Builder/Template/Element/Flash for the key 'flash ' which is set by default by the Flash component, unless specifically stated.
 
@@ -68,7 +68,7 @@ $this->Flash->success('The user has been saved', [
 </div>
 ```
 
-See CakePHP guide section /Controllers/Components/FlashComponent for further details.
+See CakePHP 3.x guide section /Controllers/Components/FlashComponent for further details.
 
 
 
