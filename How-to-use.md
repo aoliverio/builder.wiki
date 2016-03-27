@@ -56,11 +56,11 @@ $this->Flash->set('The user has been saved.', ['element' => 'success']);
 
 ```
 
-or 
+or short form, as follows:
 
 ```php
 // In your Controller
-$this->Flash->info('The user has been saved.'');
+$this->Flash->info('The user has been saved.');
 $this->Flash->error('The user has been saved.');
 $this->Flash->warning('The user has been saved.');
 $this->Flash->success('The user has been saved.');
