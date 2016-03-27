@@ -56,7 +56,7 @@ $this->Flash->set('The user has been saved.', ['element' => 'success']);
 
 ```
 
-or short form, as follows:
+Or short form, as follows:
 
 ```php
 // In your Controller
