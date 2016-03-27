@@ -47,6 +47,26 @@ $this->assign('title', 'Custom Title');
 
 By default the Flash->render using the template defined in the Builder/Template/Element/Flash for the key 'flash ' which is set by default by the Flash component, unless specifically stated.
 
+```php
+// In your Controller
+$this->Flash->set('The user has been saved.', ['element' => 'info']);
+$this->Flash->set('The user has been saved.', ['element' => 'error']);
+$this->Flash->set('The user has been saved.', ['element' => 'warning']);
+$this->Flash->set('The user has been saved.', ['element' => 'success']);
+
+```
+
+or 
+
+```php
+// In your Controller
+$this->Flash->info('The user has been saved.'');
+$this->Flash->error('The user has been saved.');
+$this->Flash->warning('The user has been saved.');
+$this->Flash->success('The user has been saved.');
+```
+
+
 For a custom behavior compared to the standard you need to define a key, as shown below:
 
 ```php
