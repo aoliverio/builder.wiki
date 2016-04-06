@@ -2,6 +2,12 @@
 
 In this page is described how to install Builder plugin (1.0.4 release and later) in your CakePHP 3.x application. The last released of Builder use CakePHP 3.2 and it's dependency libs.
 
+Creating your CakePHP project with composer:
+
+```
+php composer.phar create-project --prefer-dist cakephp/app your-project  
+```
+
 Download Builder plugin with composer:
 ```
 composer require aoliverio/builder
