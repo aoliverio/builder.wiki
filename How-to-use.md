@@ -38,7 +38,7 @@ If you want to change `<h1>Title from Controller</h1>` defined in using Builder 
 ```php
 <?php 
 // Assign custom title in view template
-$this->assign('title', 'Custom Title');
+$this->assign('title', __('Custom Title'));
 
 // Other view directive...
 ?>
