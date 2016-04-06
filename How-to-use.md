@@ -4,6 +4,14 @@ All reusable components built for Builder to provide datatables, datapicker, nav
 
 In this page I discribes how to use Builder plugin to generate a beautiful mask in Bootstrap 3 style, using shell Bake command.
 
+## Builder Auth
+
+In AppController initilize()
+```
+$this->loadComponent('Auth', \Builder\Lib\Auth::getDefaultSettings());
+```
+
+
 ## Bake with Builder theme
 Use the BAKE shell commands to generate code with the theme Builder, for example if you need to generate the code for Users table, launches this shell command:
 ```
