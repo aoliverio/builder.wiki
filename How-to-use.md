@@ -23,10 +23,7 @@ class AppController extends Controller {
     }
 
     /**
-     * This function using Builder Auth::isAuthorized
-     * 
-     * @param type $user
-     * @return type
+     * Implement authorized function using Builder Auth::isAuthorized
      */
     public function isAuthorized($user) {
         // Using Builder Auth to verify if user is authorized to access
