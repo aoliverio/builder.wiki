@@ -7,7 +7,7 @@ In this page I discribes how to use Builder plugin to generate a beautiful mask 
 ## Builder Auth
 
 Modify your AppController, as follow:
-```
+```php
 class AppController extends Controller {
 
     public function initialize() {
@@ -22,6 +22,12 @@ class AppController extends Controller {
         $this->Auth->allow(['display']);
     }
 
+    /**
+     * This function using Builder Auth::isAuthorized
+     * 
+     * @param type $user
+     * @return type
+     */
     public function isAuthorized($user) {
         // Using Builder Auth to verify if user is authorized to access
         return \Builder\Lib\Auth::isAuthorized($user['id'], $this->request);
