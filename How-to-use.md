@@ -6,7 +6,7 @@ In this page I discribes how to use Builder plugin to generate a beautiful mask 
 
 ## Builder Auth
 
-In AppController initilize()
+Modify your AppController, as follow:
 ```
 class AppController extends Controller {
 
