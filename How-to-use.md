@@ -8,7 +8,25 @@ In this page I discribes how to use Builder plugin to generate a beautiful mask 
 
 In AppController initilize()
 ```
-$this->loadComponent('Auth', \Builder\Lib\Auth::getDefaultSettings());
+class AppController extends Controller {
+
+    public function initialize() {
+        parent::initialize();
+
+        // YOUR CODE HERE
+
+        // Use cake Auth component
+        $this->loadComponent('Auth', \Builder\Lib\Auth::getDefaultSettings());
+
+        // Allow only display action without sign in.
+        $this->Auth->allow(['display']);
+    }
+
+    public function isAuthorized($user) {
+        // Using Builder Auth to verify if user is authorized to access
+        return \Builder\Lib\Auth::isAuthorized($user['id'], $this->request);
+    }
+}
 ```
 
 
