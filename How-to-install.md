@@ -15,7 +15,7 @@ composer require aoliverio/builder
 
 Load Builder plugin in your application:
 ```
-bin/cake plugin load Builder
+bin/cake plugin load -r Builder
 ```
 
 Copy files from Builder layouts, styles and scripts in your CakePHP app:
