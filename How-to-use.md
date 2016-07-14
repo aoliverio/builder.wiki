@@ -71,6 +71,7 @@ $this->assign('nav', $this->element('navbar-fixed-top'));
 
 // Other view directive...
 ?>
+```
 
 ### Change title
 
