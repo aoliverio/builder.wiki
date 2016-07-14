@@ -73,7 +73,7 @@ $this->assign('nav', $this->element('navbar-fixed-top'));
 ?>
 ```
 
-### Change title
+### Change default title
 
 If you want to change `<h1>Title from Controller</h1>` defined in using Builder layout, you can assign the value `<h1>Custom Title</h1>` leading the view template directly, as follow:
 
