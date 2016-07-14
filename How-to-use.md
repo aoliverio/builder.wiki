@@ -60,6 +60,18 @@ $(document).ready(function () {
 
 ## Layout
 
+### Change default navbar
+
+If you want to change default navbar defined in Builder layout, you can change a 'nav' block, as follow:
+
+```php
+<?php 
+// Assign custom navbar in view template
+$this->assign('nav', $this->element('navbar-fixed-top'));
+
+// Other view directive...
+?>
+
 ### Change title
 
 If you want to change `<h1>Title from Controller</h1>` defined in using Builder layout, you can assign the value `<h1>Custom Title</h1>` leading the view template directly, as follow:
