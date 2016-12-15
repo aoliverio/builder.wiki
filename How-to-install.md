@@ -1,6 +1,6 @@
 # How to install
 
-In this page is described how to install Builder plugin (1.0.4 release and later) in your CakePHP 3.x application. The last released of Builder use CakePHP 3.2 and it's dependency libs.
+In this page is described how to install Builder plugin (1.1.x release "Monument Valley") in your CakePHP 3.x application. The last released of Builder use CakePHP 3.3.x and it's dependency libs.
 
 Creating your CakePHP project with composer:
 
