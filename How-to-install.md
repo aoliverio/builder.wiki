@@ -18,6 +18,11 @@ Load Builder plugin in your application:
 bin/cake plugin load -r Builder
 ```
 
+Complete the installation using the Builder console:
+```
+bin/cake builder setup
+```
+
 Edit initialize function in src/Controller/AppController, it requires no change to the standard behavior.
 ```php
 namespace App\Controller;
