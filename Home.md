@@ -5,7 +5,7 @@ Consult the following pages to learn the basic principles of the plugin Builder:
 * [How to use](https://github.com/aoliverio/builder/wiki/How-to-use) (under construction).
 * [Tutorial to define user authentication in Builder](https://github.com/aoliverio/builder/wiki/Tutorial:-user-authentication).
 
-The last version (1.1.x series) was called "Monument Valley", from the image that appears at login. 
+The last version was called "Monument Valley", from the image that appears at login. 
 ![builder-login-area](https://raw.githubusercontent.com/aoliverio/builder/master/docs/images/login-area-screenshot.png)
 
 This version uses popup element for ADD/EDIT/DELETE/FILTER actions:
