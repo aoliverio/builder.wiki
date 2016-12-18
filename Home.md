@@ -9,13 +9,9 @@ The last version was called "Monument Valley", from the image that appears at lo
 
 ![builder-login-area](https://raw.githubusercontent.com/aoliverio/builder/master/docs/images/login-area-screenshot.png)
 
-***
-
 This version uses popup element for ADD/EDIT/DELETE/FILTER actions:
 
 ![builder-form-template](https://raw.githubusercontent.com/aoliverio/builder/master/docs/images/form-template-screenshot.png)
-
-***
 
 In this version is a new dashboad Builder been integrated:
 
