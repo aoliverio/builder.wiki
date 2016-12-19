@@ -54,3 +54,5 @@ class AppView extends View {
 ```
 
 To check the correct functioning go to the url (for example http://localhost/your-app/builder), and insert default credentials, username: **admin@admin.com** and password: **admin**. The system is ready to be used.  
+
+![builder-form-template](https://raw.githubusercontent.com/aoliverio/builder/master/docs/images/builder-dashboard-screenshot.png)
