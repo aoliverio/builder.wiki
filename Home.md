@@ -13,7 +13,7 @@ This version uses popup element for ADD/EDIT/DELETE/FILTER actions:
 
 ![builder-form-template](https://raw.githubusercontent.com/aoliverio/builder/master/docs/images/form-template-screenshot.png)
 
-In this version is a new dashboad Builder been integrated:
+In this version a new dashboad Builder has been integrated:
 
 ![builder-form-template](https://raw.githubusercontent.com/aoliverio/builder/master/docs/images/builder-dashboard-screenshot.png)
 
