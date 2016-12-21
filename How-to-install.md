@@ -27,6 +27,8 @@ Complete the installation using the Builder console:
 bin/cake builder setup
 ```
 
+### Complete installation
+
 Edit initialize function in src/Controller/AppController, it requires no change to the standard behavior.
 ```php
 namespace App\Controller;
@@ -57,6 +59,8 @@ class AppView extends View {
 }
 ```
 
-To check the correct functioning go to the url (for example http://localhost/your-app/builder), and insert default credentials, username: **admin@admin.com** and password: **admin**. The system is ready to be used.  
+### Test installation
+
+To check the correct functioning go to the url (for example [http://localhost/your-app/builder](http://localhost/your-app/builder)), and insert default credentials, username: **admin@admin.com** and password: **admin**. The system is ready to be used.  
 
 ![builder-form-template](https://raw.githubusercontent.com/aoliverio/builder/master/docs/images/builder-dashboard-screenshot.png)
