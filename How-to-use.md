@@ -32,6 +32,12 @@ class AppController extends Controller {
 }
 ```
 
+To force the user authorization:
+```
+if(intval($this->Auth->user('id') == 0))
+    return $this->redirect('/builder/users/login');
+```
+
 
 ## Bake with Builder theme
 Use the BAKE shell commands to generate code with the theme Builder, for example if you need to generate the code for Users table, launches this shell command:
