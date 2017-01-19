@@ -3,7 +3,7 @@ Insert this code in /Config/bootstrap.php
 ```php
 Configure::write('Builder', [
     'name' => 'Builder Demo',
-    'copyright' => '&copy; 2016 Builder Demo',
+    'copyright' => '&copy; ' . date('Y') . ' Builder Demo',
     'navbar' => [
         [
             'url' => '/builder',
